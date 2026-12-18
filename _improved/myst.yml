@@ -1,0 +1,103 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+
+version: 1
+extends:
+  - meta-jdh.yml
+project:
+  id: 518429e4-58c6-4b61-b0be-b7dbf745cb64
+  open_access: true
+  plugins:
+    - plugins/fix-link-escapes.mjs
+    - plugins/hermeneutics.mjs
+    - plugins/hide-figure-code.mjs
+    - plugins/jdh-dialogue.mjs
+    - plugins/jdh-figures.mjs
+    - plugins/jdh-lists.mjs
+    - plugins/jdh-table.mjs
+    - plugins/narrative-code.mjs
+    - plugins/zenodo-doi-links.mjs
+  toc:
+    - file: article.md
+  numbering:
+    sound:
+      enabled: true
+      template: Sound %s
+    video:
+      enabled: true
+      template: Video %s
+  bibliography:
+    - references.bib
+    - In Search of Truth_2.bib
+  title: "In Search of Truth: History of Education and the Use of GenAI, A Way To Train Reflective Teachers?!"
+  keywords:
+    - history of education
+    - reflexivity
+    - teacher training
+    - cross-curricular skills
+  authors:
+    - name: Giorgia Masoni
+      orcid: https://orcid.org/0000-0001-9129-5200
+      email: giorgia.masoni@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Gaëlle Martin
+      orcid: https://orcid.org/0009-0002-5779-4166
+      email: gaelle.martin@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Emmanuelle Vollenweider
+      email: emmanuelle.vollenweider@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Nicolas Perrin
+      orcid: https://orcid.org/0000-0001-9087-3793
+      email: nicolas.perrin@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Marcel Grosjean
+      orcid: https://orcid.org/0000-0002-4635-4475
+      email: marcel.grosjean@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Sabina Calastri
+      orcid: https://orcid.org/0009-0001-5835-9855
+      email: sabina-giorgia.calastri@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: David Piot
+      orcid: https://orcid.org/0000-0001-7126-3914
+      email: david.piot@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Maxime Villet
+      email: maxime.villet@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+    - name: Laura Vita
+      email: laura.vita@hepl.ch
+      affiliations:
+        - institution: Haute École Pédagogique du Canton de Vaud
+          ror: https://ror.org/01bvm0h13
+          name: Haute Ecole Pédagogique Vaud
+  github: https://github.com/salaun-marion/MiDeVUZqdmue
+  social:
+    url: https://journalofdigitalhistory.org/en/article/MiDeVUZqdmue
+  license: CC-BY-NC-ND-4.0
+site:
+  template: book-theme
